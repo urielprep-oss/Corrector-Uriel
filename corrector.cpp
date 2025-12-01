@@ -307,4 +307,4 @@ void ListaCandidatas(char szPalabrasSugeridas[][TAMTOKEN], int iNumSugeridas,
             }
         }
     }
-}
+}// Ya tengo la búsqueda, ahora añado más funciones
