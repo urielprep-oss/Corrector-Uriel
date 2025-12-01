@@ -13,3 +13,18 @@ const char ALFABETO_ES[] = {
     'n','ñ','o','p','q','r','s','t','u','v','w','x','y','z',
     'á','é','í','ó','ú'
 };
+
+// Función para limpiar y normalizar palabras
+// Convierte a minúsculas y quita espacios
+void LimpiaPalabra(char* palabra) {
+    int i = 0, j = 0;
+    while (palabra[i]) {
+        if (palabra[i] != ' ') {
+            if (isalpha((unsigned char)palabra[i])) {
+                palabra[j++] = tolower((unsigned char)palabra[i]);
+            }
+        }
+        i++;
+    }
+    palabra[j] = '\0';
+}
