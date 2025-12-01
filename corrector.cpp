@@ -28,3 +28,15 @@ void LimpiaPalabra(char* palabra) {
     }
     palabra[j] = '\0';
 }
+
+// Verifica si una palabra es válida para procesar
+int EsPalabraValida(const char* palabra) {
+    if (palabra[0] == '\0') return 0;
+
+    for (int i = 0; palabra[i]; i++) {
+        if (palabra[i] == ' ') {
+            return 0;
+        }
+    }
+    return 1;
+}
