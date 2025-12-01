@@ -1,3 +1,7 @@
-// Corrector ortográfico - Proyecto de programación
-// Autor: Uriel
-// Fecha de inicio: Mon Dec  1 10:56:02     2025
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <ctype.h>
+#include "corrector.h"
+
+#define NUMPALABRAS 70000
