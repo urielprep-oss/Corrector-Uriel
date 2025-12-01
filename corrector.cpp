@@ -308,3 +308,4 @@ void ListaCandidatas(char szPalabrasSugeridas[][TAMTOKEN], int iNumSugeridas,
         }
     }
 }// Ya tengo la búsqueda, ahora añado más funciones
+// Ordeno el diccionario para que la búsqueda binaria funcione
