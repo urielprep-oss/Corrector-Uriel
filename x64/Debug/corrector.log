@@ -1,0 +1,4 @@
+﻿  corrector.cpp
+C:\Users\uriel\source\repos\corrector\corrector\corrector.cpp(142,13): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+MSVCRTD.lib(exe_main.obj) : error LNK2019: símbolo externo main sin resolver al que se hace referencia en la función "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ)
+C:\Users\uriel\source\repos\corrector\x64\Debug\corrector.exe : fatal error LNK1120: 1 externos sin resolver
